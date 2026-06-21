@@ -1,0 +1,441 @@
+* {
+    margin: 0;
+}
+
+html,
+body {
+    padding: 0;
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    background-color: #003961;
+    flex-direction: column;
+}
+
+header {
+    width: 100%;
+}
+
+nav {
+    height: 151px;
+    width: 100%;
+    flex-shrink: 0;
+    align-self: stretch;
+    background: #002138;
+}
+
+nav ul {
+    display: flex;
+    gap: 10px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    padding-top: 70px;
+    padding-left: 20px;
+}
+
+.LastLI {
+    padding-left: 1525px;
+    color: #FFF;
+    font-family: Actor;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    text-decoration: none;
+}
+
+
+nav a {
+    display: inline-block;
+    color: #FFF;
+    font-family: Actor;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    text-decoration: none;
+    transition: color 0.2s ease, transform 0.5s ease;
+}
+
+nav a:hover{
+    cursor: pointer;
+    color: #007DD6;
+    transform: translateY(-2px);
+}
+
+
+main {
+    flex: 1;
+}
+
+.Divider{
+    display: inline-block;
+    width: 100%;
+}
+
+.cardContainer {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 200px;
+    margin-bottom: 100px;
+}
+
+section {
+     min-height: 75vh;
+    padding-bottom: 120px;
+}
+
+
+.HeroCardHolder1 {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.HeroCardHolder2 {
+    position: absolute;
+    right: 10%;
+}
+
+
+.EclipseType1 {
+    width: 260px;
+    height: 260px;
+    border-radius: 260px;
+    background: #000;
+    justify-self: center;
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    user-select: none;
+}
+
+.EclipseType1 img {
+    width: 93%;
+    height: 93%;
+    user-select: none;
+}
+
+.EclipseType2 {
+    width: 210px;
+    height: 210px;
+    border-radius: 260px;
+    background: #000;
+    justify-self: center;
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    user-select: none;
+}
+
+.EclipseType2 img {
+    width: 93%;
+    height: 93%;
+    user-select: none;
+}
+
+.HeroCard1 {
+    width: 300px;
+    height: 107px;
+    border-radius: 10px;
+    border: 1px solid #FFF;
+    background: linear-gradient(180deg, #0068B3 0%, #00508A 100%);
+    justify-self: center;
+    margin-top: 10px;
+    text-align: center;
+    transition: height 0.3s ease;
+}
+
+.HeroCard2 {
+    width: 300px;
+    height: 302px;
+    justify-self: center;
+    background: linear-gradient(180deg, #0068B3 21.84%, #00508A 121.84%);
+    margin-top: 45px;
+    border-radius: 10px;
+    border: 1px solid #FFF;
+    stroke-width: 1px;
+    stroke: #FFF;
+}
+
+.HeroCard3 {
+    width: 260px;
+    height: 50px;
+    justify-self: center;
+    background: linear-gradient(180deg, #0068B3 21.84%, #00508A 121.84%);
+    margin-top: 45px;
+    border-radius: 10px;
+    border: 1px solid #FFF;
+    stroke-width: 1px;
+    stroke: #FFF;
+    
+    text-align: center;
+    
+}
+
+.HeroCard4 {
+    width: 260px;
+    height: 200px;
+    border-radius: 10px;
+    border: 1px solid #FFF;
+    background: linear-gradient(180deg, #0068B3 0%, #00508A 100%);
+    justify-self: center;
+    margin-top: 10px;
+    text-align: center;
+    transition: height 0.3s ease;
+}
+
+.Info2{
+    text-align: center;
+    -webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color: #000;
+    font-family: Jomhuria;
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    background: url(<path-to-image>) rgb(255, 255, 255) 50% / cover no-repeat;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.expand {
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transform: translateY(-5px);
+    transition: all 0.3s ease;
+}
+
+.expand2 {
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transform: translateY(-5px);
+    transition: all 0.3s ease;
+}
+
+.content a{
+    margin-top: 10px;
+    display: block;
+    font-family: ABeeZee;
+    color: white;
+    font-size: 15px;
+    text-decoration: underline;
+    transition: color 0.2s ease, transform 0.5s ease;
+    user-select: none;
+    transition: 0.3s ease;
+}
+
+.content a:hover{
+    transform: translateY(-3px);
+}
+
+.content2 a{
+    margin-top: 10px;
+    display: block;
+    font-family: ABeeZee;
+    color: white;
+    font-size: 15px;
+    text-decoration: underline;
+    transition: color 0.2s ease, transform 0.5s ease;
+    user-select: none;
+    transition: 0.3s ease;
+}
+
+.content2 a:hover{
+    transform: translateY(-3px);
+}
+
+.HeroCard1.active .expand {
+    min-height: 100px;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.HeroCard4.active .expand2 {
+    min-height: 100px;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+
+.Info1 {
+    -webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color: #000;
+    font-family: ABeeZee;
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    background: url(<path-to-image>) rgb(255, 255, 255) 50% / cover no-repeat;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.infoMore1, .infoMore2 {
+    -webkit-text-stroke-width:1px;
+    -webkit-text-stroke-color: #000;
+    font-family: ABeeZee;
+    color: white;
+    font-size: 25px;
+    text-decoration: underline;
+    transition: color 0.2s ease, transform 0.5s ease;
+    user-select: none;
+}
+
+.infoMore1:hover, .infoMore2:hover{
+    cursor: pointer;
+    color: #007DD6;
+    transform: translateY(-2px);
+}
+
+.Arrow{
+margin-left: 10px;
+}
+
+body.light-mode {
+    background-color: #b1b1b1;
+}
+
+
+body.light-mode nav, body.light-mode footer {
+    background: linear-gradient(180deg, #0068B3 0%, #00508A 100%);
+}
+
+body.light-mode nav a,
+body.light-mode .ViewMode {
+    color: #000;
+}
+
+
+body.light-mode .HeroCard1,
+body.light-mode .HeroCard2,
+body.light-mode .HeroCard3,
+body.light-mode .HeroCard4 {
+    background: linear-gradient(180deg, #0068B3 0%, #00508A 100%);
+    border: 2px solid #000;
+}
+
+body.light-mode .Info1,
+body.light-mode .Info2 {
+    color: #000;
+    -webkit-text-fill-color: #000;
+    -webkit-text-stroke: 0;
+    background: none;
+}
+
+
+body.light-mode .content a,
+body.light-mode .content2 a {
+    color: #000;
+}
+
+
+body, nav, .HeroCard1, .HeroCard2, .HeroCard3, .HeroCard4 {
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+
+
+footer {
+    height: 108px;
+    flex-shrink: 0;
+    align-self: stretch;
+    background: #002138;
+}
+
+@media (max-width: 768px) {
+
+
+    nav {
+        height: auto;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: flex-start;
+        padding-top: 20px;
+        padding-left: 15px;
+        gap: 10px;
+    }
+
+    .LastLI {
+        padding-left: 0;
+        font-size: 18px;
+    }
+
+    nav a {
+        font-size: 18px;
+    }
+
+ 
+    .cardContainer {
+        flex-direction: column;
+        align-items: center;
+        gap: 60px;
+        margin-bottom: 50px;
+    }
+
+ 
+    .HeroCardHolder1,
+    .HeroCardHolder2 {
+        position: static;
+        transform: none;
+    }
+
+  
+    .HeroCard1,
+    .HeroCard2,
+    .HeroCard3,
+    .HeroCard4 {
+        width: 90%;
+        max-width: 320px;
+    }
+
+    .HeroCard2 {
+        height: auto;
+        padding: 10px;
+    }
+
+   
+    .EclipseType1 {
+        width: 180px;
+        height: 180px;
+    }
+
+    .EclipseType2 {
+        width: 160px;
+        height: 160px;
+    }
+
+   
+    .Info1 {
+        font-size: 24px;
+    }
+
+    .Info2 {
+        font-size: 22px;
+    }
+
+    .infoMore1,
+    .infoMore2 {
+        font-size: 18px;
+    }
+
+
+    section {
+        min-height: auto;
+        padding-bottom: 60px;
+    }
+}
